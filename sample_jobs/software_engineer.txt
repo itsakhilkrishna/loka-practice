@@ -1,0 +1,20 @@
+Title: Senior Software Engineer
+
+Responsibilities:
+- Design backend services
+- Review code
+- Mentor junior developers
+- Work with product managers
+- Participate in architecture discussions
+
+Required Experience:
+5+ years
+
+Leadership:
+Technical mentoring but no direct reports
+
+Decision Making:
+Makes technical decisions for the team
+
+Business Impact:
+Develops core platform features used by customers
